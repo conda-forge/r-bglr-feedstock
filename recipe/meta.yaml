@@ -3,7 +3,7 @@
 
 package:
   name: r-bglr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1122549fd53e1d050b99bebae3e56f2e3d2135c6b622acba9fd4bfa14a97c792
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
